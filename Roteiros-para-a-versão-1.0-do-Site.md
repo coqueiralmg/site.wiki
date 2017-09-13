@@ -6,4 +6,4 @@
 - [x] Somente notícias em destaque vão aparecer na página inicial.
 ### Administrador do Site
 - [ ] Implementação de tela de auditoria do sistema e seu respectivos relatórios.
-- [ ] Implementação do recurso em que o usuário possa editar seus próprios dados e alterar sua senha, sempre que desejar.
+- [x] Implementação do recurso em que o usuário possa editar seus próprios dados e alterar sua senha, sempre que desejar.
