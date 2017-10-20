@@ -1,2 +1,2 @@
-- [ ] Sistema de mensagens internas dentro do sistema administrativo
+- [x] Sistema de mensagens internas dentro do sistema administrativo
 - [ ] Ouvidoria da prefeitura
