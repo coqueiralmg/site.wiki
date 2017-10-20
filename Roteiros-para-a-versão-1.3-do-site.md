@@ -1,3 +1,3 @@
 - [ ] Cadastro de Respostas Padrão no sistema de ouvidoria.
 - [ ] Criação de FAQ ("Perguntas Mais Frequentes").
-- [ ] Integração do FAQ com ouvidoria, permitindo com que o usuário veja FAQ antes mesmo de finalizar o envio de mensagem.
+- [ ] Integração do FAQ com ouvidoria, permitindo com que o usuário veja FAQ antes mesmo de finalizar o envio de mensagem e ainda, fazendo sugestões baseadas no que foi escrito.
