@@ -1,0 +1,2 @@
+- [ ] Criação de FAQ ("Perguntas Mais Frequentes")
+- [ ] Integração do FAQ com ouvidoria, permitindo com que o usuário veja FAQ antes mesmo de finalizar o envio de mensagem.
