@@ -1,3 +1,4 @@
+- [ ] Implementação do Feed RSS, mostrando notícias e licitações.
 - [ ] Melhorias no sistema de Firewall fazendo aplicações de IPs de lista branca, para serem utilizados tanto em sistema administrativo, quanto em sites.
 - [ ] Implementação do reCaptcha no login do sistema administrativo (usando o modo invisível sempre em IPs de lista branca e visível em IPs que não são lista branca).
 - [ ] Fazer com que o reCaptcha seja sempre invisível em IPs de lista branca, no sistema de ouvidoria.
