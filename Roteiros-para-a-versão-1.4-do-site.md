@@ -1,1 +1,3 @@
 - [ ] Melhorias gerais do código-fonte do site, aumentando a sua performance e modificando as boas práticas de desenvolvimento da plataforma CakePHP, tornando ainda mais veloz e mais seguro, e com mais facilidade de se fazer manutenção.
+
+- [ ] Criação de recursos de anotações e tarefas dentro do sistema administrativo, com a possibilidade de futuramente sincronizar em servidor. O recurso pode ser integrado ao Firebase.
