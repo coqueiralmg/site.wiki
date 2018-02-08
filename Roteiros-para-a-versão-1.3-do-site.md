@@ -5,3 +5,4 @@
 - [ ] Cadastro de Respostas Padrão no sistema de ouvidoria.
 - [ ] Criação de FAQ ("Perguntas Mais Frequentes").
 - [ ] Integração do FAQ com ouvidoria, permitindo com que o usuário veja FAQ antes mesmo de finalizar o envio de mensagem e ainda, fazendo sugestões baseadas no que foi escrito.
+- [ ] Implementação de sistema automatizado (robozinho) que alerta aos ouvidores e responsáveis sobre o andamento das manifestações da ouvidoria.
