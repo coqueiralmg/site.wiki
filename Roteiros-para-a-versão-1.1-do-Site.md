@@ -1,3 +1,3 @@
 - [x] Sistema de mensagens internas dentro do sistema administrativo
 - [x] Cadastro de Feriados
-- [ ] Ouvidoria da prefeitura
+- [x] Ouvidoria da prefeitura
