@@ -1,0 +1,3 @@
+- [ ] Adição de atalhos de teclado nas telas do sistema administrativo
+- [ ] Melhorias na busca, tornando mais inteligente em busca simples no site, em telas de publicações e licitações
+- [ ] Manual do usuário do sistema administrativo
