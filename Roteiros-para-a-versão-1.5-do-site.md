@@ -1,3 +1,4 @@
 - [ ] Adição de atalhos de teclado nas telas do sistema administrativo
-- [ ] Melhorias na busca, tornando mais inteligente em busca simples no site, em telas de publicações e licitações
+- [ ] Melhorias na busca, tornando mais inteligente em busca simples no site, em telas de publicações, licitações e concursos.
+- [ ] Webservice de listagem de licitações, publicações e concursos.
 - [ ] Manual do usuário do sistema administrativo
