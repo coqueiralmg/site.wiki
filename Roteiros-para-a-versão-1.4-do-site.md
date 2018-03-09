@@ -7,3 +7,7 @@
 - [ ] Implementação da Newsletter da Prefeitura Municipal de Coqueiral, onde a pessoa poderá receber novidades quanto a notícias, concursos e licitações.
 
 - [ ] Exportação de listagem de todos os itens da lista para Excel
+
+- [ ] Notificação popup de novas mensagens do sistema administrativo
+
+- [ ] Notificação popup de segurança e atividades suspeitas do usuário
