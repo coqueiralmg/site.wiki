@@ -1,5 +1,6 @@
 # Geral
 - [ ] Melhoria de usabilidade nas telas de cadastro e edição no sistema administrativo.
+- [ ] Implementação de auto-salvamento de dados ao fazer cadastros.
 - [ ] Aviso do usuário ao sair de uma página de cadastro que ainda não foi salvo.
 - [ ] Implementação de anexos adicionais em licitações (site e admin), com a possibilidade de ainda ver o status do andamento de licitações.
 - [ ] Implementação da funcionalidade de concurso público (site e admin), com a possibilidade de ainda ver o status do andamento do concurso público.
