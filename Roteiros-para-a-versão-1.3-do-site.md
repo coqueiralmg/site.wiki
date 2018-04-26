@@ -1,3 +1,4 @@
+- [ ] Notificação de que o usuário está fora da internet e alertando quando o usuário retornar.
 - [ ] Implementação do Feed RSS, mostrando notícias, concursos públicos e licitações.
 - [ ] Melhorias no sistema de Firewall fazendo aplicações de IPs de lista branca, para serem utilizados tanto em sistema administrativo, quanto em sites.
 - [ ] Implementação do reCaptcha no login do sistema administrativo (usando o modo invisível sempre em IPs de lista branca e visível em IPs que não são lista branca).
