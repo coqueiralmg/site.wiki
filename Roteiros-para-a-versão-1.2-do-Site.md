@@ -9,5 +9,5 @@
 # Administração
 - [x] Melhoria de usabilidade nas telas de cadastro e edição no sistema administrativo.
 - [x] Implementação de auto-salvamento de dados ao fazer cadastros.
-- [ ] Aviso do usuário ao sair de uma página de cadastro que ainda não foi salvo.
+- [x] Aviso do usuário ao sair de uma página de cadastro que ainda não foi salvo.
 - [ ] Agendamento de publicação de notícias para datas futuras.
