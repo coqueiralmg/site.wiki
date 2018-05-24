@@ -4,6 +4,5 @@
 - [ ] Implementação do reCaptcha no login do sistema administrativo (usando o modo invisível sempre em IPs de lista branca e visível em IPs que não são lista branca).
 - [ ] Fazer com que o reCaptcha seja sempre invisível em IPs de lista branca, no sistema de ouvidoria.
 - [ ] Cadastro de Respostas Padrão no sistema de ouvidoria.
-- [ ] Criação de FAQ ("Perguntas Mais Frequentes").
 - [ ] Integração do FAQ com ouvidoria, permitindo com que o usuário veja FAQ antes mesmo de finalizar o envio de mensagem e ainda, fazendo sugestões baseadas no que foi escrito.
 - [ ] Implementação de sistema automatizado (robozinho) que alerta aos ouvidores e responsáveis sobre o andamento das manifestações da ouvidoria.
