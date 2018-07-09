@@ -12,3 +12,4 @@
 - [x] Implementação de auto-salvamento de dados ao fazer cadastros.
 - [x] Aviso do usuário ao sair de uma página de cadastro que ainda não foi salvo.
 - [ ] Agendamento de publicação de notícias para datas futuras.
+- [ ] Cadastro interno de chamados da ouvidoria
