@@ -6,6 +6,8 @@
 - [x] Nova página de publicações, onde serão armazenados editais e outros documentos oficiais da prefeitura.
 - [ ] Tela de feriados municipais no site da prefeitura, com suporte a edição de páginas relacionadas.
 - [ ] Criação de FAQ ("Perguntas Mais Frequentes").
+- [ ] Cadastro interno de ouvidoria
+
 
 # Administração
 - [x] Melhoria de usabilidade nas telas de cadastro e edição no sistema administrativo.
