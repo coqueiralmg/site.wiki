@@ -7,3 +7,4 @@
 - [ ] Integração do FAQ com ouvidoria, permitindo com que o usuário veja FAQ antes mesmo de finalizar o envio de mensagem e ainda, fazendo sugestões baseadas no que foi escrito.
 - [ ] Implementação de sistema automatizado (robozinho) que alerta aos ouvidores e responsáveis sobre o andamento das manifestações da ouvidoria.
 - [ ] Implementação da funcionalidade copiar cargos de um concurso para o outro.
+- [ ] Correção de bugs relativos de CK Editor, e melhorias da funcionalidades, podendo haver a possibilidade de atualizar a versão da ferramenta.
