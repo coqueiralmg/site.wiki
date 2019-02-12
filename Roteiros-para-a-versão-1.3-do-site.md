@@ -1,4 +1,6 @@
-- [ ] Notificação de que o usuário está fora da internet e alertando quando o usuário retornar.
+- [ ] Implementação de sistema de configurações personalizadas do sistema. Serão salvos em uma base de dados não-relacional.
+- [ ] Melhorias nas telas de ouvidoria, tornando mais consistente
+- [ ] Notificação de que o usuário está fora da internet e alertando quando a rede voltar a funcionar.
 - [ ] Implementação do Feed RSS, mostrando notícias, concursos públicos e licitações.
 - [ ] Melhorias no sistema de Firewall fazendo aplicações de IPs de lista branca, para serem utilizados tanto em sistema administrativo, quanto em sites.
 - [ ] Implementação do reCaptcha no login do sistema administrativo (usando o modo invisível sempre em IPs de lista branca e visível em IPs que não são lista branca).
@@ -6,5 +8,8 @@
 - [ ] Cadastro de Respostas Padrão no sistema de ouvidoria.
 - [ ] Integração do FAQ com ouvidoria, permitindo com que o usuário veja FAQ antes mesmo de finalizar o envio de mensagem e ainda, fazendo sugestões baseadas no que foi escrito.
 - [ ] Implementação de sistema automatizado (robozinho) que alerta aos ouvidores e responsáveis sobre o andamento das manifestações da ouvidoria.
-- [ ] Implementação da funcionalidade copiar cargos de um concurso para o outro.
-- [ ] Correção de bugs relativos de CK Editor, e melhorias da funcionalidades, podendo haver a possibilidade de atualizar a versão da ferramenta.
+- [ ] Correção de bugs relativos de CK Editor, e melhorias da funcionalidades, podendo haver a possibilidade de atualizar a 
+versão da ferramenta.
+- [ ] Sistema de Feedback de FAQ.
+- [ ] Exportação para Excel, CSV e PDF em todas as telas de consulta.
+- [ ] Sistema de notificação de atualizações de licitação e cadastro de interessados
