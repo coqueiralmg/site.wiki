@@ -4,7 +4,7 @@
 - [x] Implementação da funcionalidade de concurso público (site e admin), com a possibilidade de ainda ver o status do andamento do concurso público.
 - [x] Nova página de legislação (atualmente está como "publicações"), criando várias formas e opções de pesquisa (por tipo de documento ou por ano), bem como a possibilidade de agrupar por tipo ou por ano, dando a possibilidade de ter vários tipos de visualização. Além disso, é preciso exibir os documentos em destaque, na página inicial de publicações.
 - [x] Nova página de publicações, onde serão armazenados editais e outros documentos oficiais da prefeitura.
-- [ ] Tela de feriados municipais no site da prefeitura, com suporte a edição de páginas relacionadas.
+- [x] Tela de feriados municipais no site da prefeitura, com suporte a edição de páginas relacionadas.
 - [x] Criação de FAQ ("Perguntas Mais Frequentes").
 
 # Administração
