@@ -13,3 +13,4 @@ versão da ferramenta.
 - [ ] Sistema de Feedback de FAQ.
 - [ ] Exportação para Excel, CSV e PDF em todas as telas de consulta.
 - [ ] Sistema de notificação de atualizações de licitação e cadastro de interessados
+- [ ] Gerenciamento de Assuntos
