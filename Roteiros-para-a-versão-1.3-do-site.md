@@ -1,4 +1,5 @@
 ## Geral
+- [ ] Tornar administrável a listagem de arquivos de relatórios de movimentação financeira.
 - [ ] Implementação de sistema de configurações personalizadas do sistema. Serão salvos em uma base de dados não-relacional. Alterações devem afetar tanto o sistema administrativo, quanto o site.
 - [ ] Melhoria na exibição na página de erros, onde erros devem aparecer com todos os detalhes possíveis e ainda registrando em log. Ver a possibilidade de criar tela de relatório de erros.
 - [ ] Melhorias no sistema de Firewall fazendo aplicações de IPs de lista branca, para serem utilizados tanto em sistema administrativo, quanto em site.
