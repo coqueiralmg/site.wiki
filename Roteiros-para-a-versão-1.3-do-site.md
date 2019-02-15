@@ -1,3 +1,4 @@
+- [ ] Melhoria na exibição na página de erros, onde erros devem aparecer com todos os detalhes possíveis e ainda registrando em log, bem como enviando e-mail.
 - [ ] Implementação de sistema de configurações personalizadas do sistema. Serão salvos em uma base de dados não-relacional.
 - [ ] Melhorias nas telas de ouvidoria, tornando mais consistente
 - [ ] Notificação de que o usuário está fora da internet e alertando quando a rede voltar a funcionar.
