@@ -9,6 +9,7 @@
 - [ ] Implementação do Feed RSS, mostrando notícias, concursos públicos e licitações.
 ## Admin
 - [ ] Padronização das caixas de seleção de itens, usando o mesmo script de seleção de assuntos, com direito a busca em próprios itens.
+- [ ] Melhoria na migração de licitações de formato antigo e formato novo, criando seção para adicionar extratos, comunicado e informativos na mesma tela.
 - [ ] Ajustes na auditoria do sistema, com verificação e padronização de dados complementares das alterações dos arquivos.
 - [ ] Notificação de que o usuário está fora da internet e alertando quando a rede voltar a funcionar.
 - [ ] Implementação do reCaptcha no login do sistema administrativo (usando o modo invisível sempre em IPs de lista branca e visível em IPs que não são lista branca).
