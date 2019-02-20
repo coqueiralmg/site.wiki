@@ -8,7 +8,6 @@
 - [ ] Sistema de notificação de atualizações de licitação e cadastro de interessados.
 ## Site
 - [ ] Implementação de busca de assuntos de legislação e licitações.
-- [ ] Implementação de exibição em formato sanfona de extrato de licitações
 ## Admin
 - [ ] Padronização das caixas de seleção de itens, usando o mesmo script de seleção de assuntos, com direito a busca em próprios itens.
 - [ ] Melhoria na migração de licitações de formato antigo e formato novo, criando seção para adicionar extratos, comunicado e informativos na mesma tela.
