@@ -20,3 +20,4 @@
 - [ ] Correção de bugs relativos de CK Editor, e melhorias da funcionalidades, podendo haver a possibilidade de atualizar a versão da ferramenta.
 - [ ] Exportação para Excel, CSV e PDF em todas as telas de consulta.
 - [ ] Gerenciamento de Assuntos
+- [ ] Criação de EsterEgg pra permitir a criação de licitações no formato antigo, com mensagens para desestimular a prática.
