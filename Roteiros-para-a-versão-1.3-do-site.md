@@ -7,7 +7,7 @@
 - [ ] Implementação de log particular de alterações de licitação e legislação.
 - [ ] Sistema de notificação de atualizações de licitação e cadastro de interessados.
 ## Site
-- [ ] Implementação do Feed RSS, mostrando notícias, concursos públicos e licitações.
+- [ ] Implementação de busca de assuntos de legislação e licitações.
 ## Admin
 - [ ] Padronização das caixas de seleção de itens, usando o mesmo script de seleção de assuntos, com direito a busca em próprios itens.
 - [ ] Melhoria na migração de licitações de formato antigo e formato novo, criando seção para adicionar extratos, comunicado e informativos na mesma tela.
