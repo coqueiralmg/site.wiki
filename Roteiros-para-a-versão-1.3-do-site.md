@@ -6,6 +6,7 @@
 - [ ] Sistema de Feedback de Dúvidas e Perguntas com relatório administrativo.
 - [ ] Implementação de log particular de alterações de licitação e legislação.
 - [ ] Sistema de notificação de atualizações de licitação e cadastro de interessados.
+- [ ] Melhoria e detalhamento maior na gestão de dados de legislação
 ## Site
 - [ ] Implementação de busca de assuntos de legislação e licitações.
 ## Admin
