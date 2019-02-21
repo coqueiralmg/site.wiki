@@ -4,3 +4,4 @@
 - [ ] Notificação popup de novas mensagens do sistema administrativo
 - [ ] Notificação popup de segurança e atividades suspeitas do usuário
 - [ ] Integração do FAQ com ouvidoria, permitindo com que o usuário veja FAQ antes mesmo de finalizar o envio de mensagem e ainda, fazendo sugestões baseadas no que foi escrito.
+- [ ] Implantação da ordenação por clique de coluna nas listagens de busca
