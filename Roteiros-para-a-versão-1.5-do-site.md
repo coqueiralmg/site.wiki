@@ -3,3 +3,4 @@
 - [ ] Melhorias na busca, tornando mais inteligente em busca simples no site, em telas de publicações, licitações e concursos.
 - [ ] Webservice de listagem de licitações, publicações e concursos.
 - [ ] Manual do usuário do sistema administrativo
+- [ ] Tornar o sistema administrativo 100% responsivo
