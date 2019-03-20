@@ -22,3 +22,4 @@
 - [ ] Exportação para Excel, CSV e PDF em todas as telas de consulta.
 - [ ] Gerenciamento de Assuntos
 - [ ] Criação de EsterEgg pra permitir a criação de licitações no formato antigo, com mensagens para desestimular a prática.
+- [ ] Melhoria de segurança ao subir arquivos tipo ZIP no site.
